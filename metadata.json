@@ -1,0 +1,6 @@
+{
+  "name": "Student Attendance System",
+  "description": "ระบบจัดการเช็คชื่อนักเรียนและวิเคราะห์ข้อมูลสถิติการเข้าเรียน รองรับการสร้างหลายห้องเรียนและรายงานผลเป็น PDF พร้อมบันทึกข้อมูลใน Google Sheets",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
